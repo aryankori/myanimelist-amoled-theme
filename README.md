@@ -1,7 +1,7 @@
-# MyAnimeList AMOLED Theme 🌙
+# MyAnimeList AMOLED Theme 
 An ultra-dark, modern AMOLED theme for MyAnimeList with stunning cyan accents. Perfect for night-time browsing and OLED displays.
 
-## ✨ Features
+##  Features
 - **True AMOLED Black** - Pure black (#000000) background for perfect OLED blacks
 - **Cyan Accents** - Beautiful cyan highlights (#00e5ff) for links and interactive elements
 - **Modern Design** - Clean, contemporary styling with smooth borders and shadows
@@ -10,7 +10,7 @@ An ultra-dark, modern AMOLED theme for MyAnimeList with stunning cyan accents. P
 - **Custom Scrollbar** - Themed scrollbar that matches the dark aesthetic
 - **Eye-Friendly** - Reduced eye strain for extended browsing sessions
 
-## 🎨 Color Palette
+##  Color Palette
 - Primary Background: `#000000` (True Black)
 - Secondary Background: `#0a0a0a`
 - Card Background: `#0f0f0f`
@@ -18,7 +18,7 @@ An ultra-dark, modern AMOLED theme for MyAnimeList with stunning cyan accents. P
 - Text Primary: `#e0e0e0`
 - Text Secondary: `#9e9e9e`
 
-## 📦 Installation
+##  Installation
 
 ### Using Stylus (Recommended)
 1. Install [Stylus](https://add0n.com/stylus.html) browser extension
@@ -38,7 +38,7 @@ An ultra-dark, modern AMOLED theme for MyAnimeList with stunning cyan accents. P
 2. Use any CSS injection tool of your choice
 3. Apply the styles to `myanimelist.net`
 
-## 📋 Step-by-Step Guide for Beginners
+##  Step-by-Step Guide for Beginners
 
 ### Method 1: Apply Theme Directly to MyAnimeList (Using Browser Extension)
 
@@ -93,7 +93,7 @@ An ultra-dark, modern AMOLED theme for MyAnimeList with stunning cyan accents. P
 **Option A: Using GitHub's Web Editor**
 1. Navigate to this repository: [https://github.com/aryankori/myanimelist-amoled-theme](https://github.com/aryankori/myanimelist-amoled-theme)
 2. Click on the file you want to edit (e.g., `style.css` or `README.md`)
-3. Click the pencil icon (✏️) labeled "Edit this file" in the top-right
+3. Click the pencil icon () labeled "Edit this file" in the top-right
 4. Make your changes in the web editor
 5. Scroll down to "Commit changes" section
 6. Add a commit message describing your changes
@@ -128,16 +128,16 @@ An ultra-dark, modern AMOLED theme for MyAnimeList with stunning cyan accents. P
 1. Visit: [https://stackblitz.com/github/aryankori/myanimelist-amoled-theme](https://stackblitz.com/github/aryankori/myanimelist-amoled-theme)
 2. Edit files in the StackBlitz editor
 
-## 🖼️ Screenshots
+##  Screenshots
 *Experience the dark side of anime tracking with our AMOLED theme!*
 
-## 🎯 Compatibility
-- ✅ Works on all modern browsers (Chrome, Firefox, Edge, Safari)
-- ✅ Compatible with MyAnimeList's current design
-- ✅ Optimized for desktop and mobile viewing
-- ✅ Perfect for OLED/AMOLED displays
+##  Compatibility
+-  Works on all modern browsers (Chrome, Firefox, Edge, Safari)
+-  Compatible with MyAnimeList's current design
+-  Optimized for desktop and mobile viewing
+-  Perfect for OLED/AMOLED displays
 
-## 🛠️ Customization
+##  Customization
 Want to personalize the theme? You can easily modify the CSS variables at the top of `style.css`:
 
 ```css
@@ -149,35 +149,35 @@ Want to personalize the theme? You can easily modify the CSS variables at the to
 }
 ```
 
-## 📝 Notes
+##  Notes
 - This theme uses CSS variables for easy customization
 - All important declarations use `!important` to override default MAL styles
 - The theme includes hover effects and smooth transitions
 - Status and score colors are carefully chosen for readability
 
-## 🤝 Contributing
+##  Contributing
 Feel free to:
 - Report issues
 - Suggest improvements
 - Submit pull requests
 - Share your customizations
 
-## 📄 License
+##  License
 MIT License - feel free to use, modify, and distribute!
 
-## 🌟 Support
+##  Support
 If you enjoy this theme, consider:
-- ⭐ Starring this repository
-- 🐛 Reporting bugs or issues
-- 💡 Suggesting new features
-- 🔄 Sharing with other MAL users
+-  Starring this repository
+-  Reporting bugs or issues
+-  Suggesting new features
+-  Sharing with other MAL users
 
-## 🔗 Links
+##  Links
 - [MyAnimeList](https://myanimelist.net/)
 - [Stylus Extension](https://add0n.com/stylus.html)
 
 ---
 
-**Happy browsing! 🎬✨**
+**Happy browsing! **
 
-Made with ❤️ for the anime community
+Made with  for the anime community
